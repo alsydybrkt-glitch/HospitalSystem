@@ -1,0 +1,44 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="preconnect" href="https://images.unsplash.com" />
+      <link rel="preconnect" href="https://plus.unsplash.com" />
+      <link
+        rel="preload"
+        as="image"
+        href="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=75"
+        imagesrcset="
+          https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=480&q=70 480w,
+          https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=75 800w,
+          https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=75 1200w
+        "
+        imagesizes="(min-width: 1024px) 50vw, 100vw"
+        fetchpriority="high"
+      />
+      <title>تصميم موقع إدارة طبيب</title>
+      <style>
+        html { 
+          scroll-behavior: smooth; 
+          scroll-padding-top: 80px; 
+          min-height: 100%;
+        } 
+        body { 
+          margin: 0; 
+          min-height: 100vh;
+          overflow-x: hidden;
+        } 
+        #root { 
+          min-height: 100vh; 
+        }
+      </style>
+    </head>
+
+    <body>
+      <div id="root"></div>
+      <script type="module" src="/src/main.tsx"></script>
+    </body>
+  </html>
+  

@@ -1,0 +1,265 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Base Font Size */
+  --font-size: var(--font-size-base);
+
+  /* ========================================
+     THEME COLORS (using Design Tokens)
+     ======================================== */
+
+  /* Main Colors - Medical Blue & Purple Theme */
+  --background: var(--color-neutral-50);
+  --foreground: var(--color-neutral-900);
+  --card: #ffffff;
+  --card-foreground: var(--color-neutral-900);
+  --popover: #ffffff;
+  --popover-foreground: var(--color-neutral-900);
+
+  /* Primary - Blue */
+  --primary: var(--color-brand-blue-500);
+  --primary-foreground: #ffffff;
+  --primary-light: var(--color-brand-blue-400);
+  --primary-dark: var(--color-brand-blue-600);
+
+  /* Secondary - Purple */
+  --secondary: var(--color-brand-purple-600);
+  --secondary-foreground: #ffffff;
+  --secondary-light: var(--color-brand-purple-400);
+  --secondary-dark: var(--color-brand-purple-700);
+
+  /* Accent Colors */
+  --accent: var(--color-neutral-100);
+  --accent-foreground: var(--color-neutral-900);
+  --muted: var(--color-neutral-100);
+  --muted-foreground: var(--color-neutral-500);
+
+  /* Semantic Colors */
+  --success: var(--color-success-600);
+  --success-foreground: #ffffff;
+  --warning: var(--color-warning-500);
+  --warning-foreground: #ffffff;
+  --destructive: var(--color-danger-500);
+  --destructive-foreground: #ffffff;
+  --info: var(--color-info-500);
+  --info-foreground: #ffffff;
+  --danger: var(--color-danger-500);
+  --danger-foreground: #ffffff;
+
+  /* UI Elements */
+  --border: var(--color-neutral-200);
+  --input: var(--color-neutral-200);
+  --input-background: var(--color-neutral-50);
+  --switch-background: var(--color-neutral-300);
+  --ring: var(--color-brand-blue-500);
+
+  /* Chart Colors */
+  --chart-1: var(--color-brand-blue-500);
+  --chart-2: var(--color-brand-purple-600);
+  --chart-3: var(--color-success-600);
+  --chart-4: var(--color-warning-500);
+  --chart-5: var(--color-danger-500);
+
+  /* Sidebar */
+  --sidebar: #ffffff;
+  --sidebar-foreground: var(--color-neutral-900);
+  --sidebar-primary: var(--color-brand-blue-500);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--color-neutral-100);
+  --sidebar-accent-foreground: var(--color-neutral-900);
+  --sidebar-border: var(--color-neutral-200);
+  --sidebar-ring: var(--color-brand-blue-500);
+
+  /* Design System Values */
+  --radius: var(--radius-lg);
+}
+
+.dark {
+  /* ========================================
+     DARK MODE COLORS (using Design Tokens)
+     ======================================== */
+
+  /* Main Colors - Dark Mode */
+  --background: var(--color-neutral-900);
+  --foreground: var(--color-neutral-100);
+  --card: var(--color-neutral-800);
+  --card-foreground: var(--color-neutral-100);
+  --popover: var(--color-neutral-800);
+  --popover-foreground: var(--color-neutral-100);
+
+  /* Primary - Blue (Lighter in dark mode) */
+  --primary: var(--color-brand-blue-400);
+  --primary-foreground: var(--color-neutral-900);
+  --primary-light: var(--color-brand-blue-300);
+  --primary-dark: var(--color-brand-blue-500);
+
+  /* Secondary - Purple (Lighter in dark mode) */
+  --secondary: var(--color-brand-purple-400);
+  --secondary-foreground: var(--color-neutral-900);
+  --secondary-light: var(--color-brand-purple-300);
+  --secondary-dark: var(--color-brand-purple-600);
+
+  /* Accent Colors */
+  --accent: var(--color-neutral-700);
+  --accent-foreground: var(--color-neutral-100);
+  --muted: var(--color-neutral-700);
+  --muted-foreground: var(--color-neutral-400);
+
+  /* Semantic Colors - Adjusted for dark mode */
+  --success: var(--color-success-400);
+  --success-foreground: var(--color-neutral-900);
+  --warning: var(--color-warning-400);
+  --warning-foreground: var(--color-neutral-900);
+  --destructive: var(--color-danger-400);
+  --destructive-foreground: var(--color-neutral-900);
+  --info: var(--color-info-400);
+  --info-foreground: var(--color-neutral-900);
+  --danger: var(--color-danger-400);
+  --danger-foreground: var(--color-neutral-900);
+
+  /* UI Elements */
+  --border: var(--color-neutral-700);
+  --input: var(--color-neutral-700);
+  --input-background: var(--color-neutral-800);
+  --switch-background: var(--color-neutral-600);
+  --ring: var(--color-brand-blue-400);
+
+  /* Chart Colors - Adjusted for dark mode */
+  --chart-1: var(--color-brand-blue-400);
+  --chart-2: var(--color-brand-purple-400);
+  --chart-3: var(--color-success-400);
+  --chart-4: var(--color-warning-400);
+  --chart-5: var(--color-danger-400);
+
+  /* Sidebar */
+  --sidebar: var(--color-neutral-800);
+  --sidebar-foreground: var(--color-neutral-100);
+  --sidebar-primary: var(--color-brand-blue-400);
+  --sidebar-primary-foreground: var(--color-neutral-900);
+  --sidebar-accent: var(--color-neutral-700);
+  --sidebar-accent-foreground: var(--color-neutral-100);
+  --sidebar-border: var(--color-neutral-700);
+  --sidebar-ring: var(--color-brand-blue-400);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-light: var(--secondary-light);
+  --color-secondary-dark: var(--secondary-dark);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-danger: var(--danger);
+  --color-danger-foreground: var(--danger-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+  }
+
+  h2 {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+  }
+
+  h3 {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+  }
+
+  h4 {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+  }
+
+  label {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+  }
+
+  button {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-normal);
+  }
+
+  input {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-normal);
+    line-height: var(--line-height-normal);
+  }
+}
